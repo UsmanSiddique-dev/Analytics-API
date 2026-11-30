@@ -58,6 +58,8 @@ RUN apt-get remove --purge -y \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
+COPY ./boot/docker-run.sh /opt/run.sh
+RUN  chmod +x /opt/run.sh    
 # Run the FastAPI project via the runtime script
 # when the container starts
 CMD ./paracord_runner.sh

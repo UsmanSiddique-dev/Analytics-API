@@ -6,7 +6,6 @@ app=FastAPI()
 
 @app.get("/")
 def Home():
-    
     return {"message":"server is Live"}
 
 
